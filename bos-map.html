@@ -43,9 +43,14 @@
       padding: 12px;
       box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
     }
+    .container {
+      width: 100%;
+      max-width: 1000px; /* Controls the max width so it isn't overly wide on desktop */
+      margin: 0 auto;
+    }
     #regions_div {
       width: 100%;
-      min-height: 400px;
+      aspect-ratio: 16 / 10; /* Locks height to match the map's exact shape at every width */
     }
     .legend {
       margin-top: 12px;
@@ -166,6 +171,9 @@
       var chart = new google.visualization.GeoChart(document.getElementById('regions_div'));
 
       function drawChart() {
+        var container = document.getElementById('regions_div');
+        options.width = container.offsetWidth;
+        options.height = Math.round(container.offsetWidth * 0.625);
         chart.draw(data, options);
       }
 
