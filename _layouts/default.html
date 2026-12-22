@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <title>{{ page.title }} | My Origami Website</title>
+  <link rel="stylesheet" href="{{ '/css/styles.css' | relative_url }}">
+  {% if page.extra_css %}
+  <link rel="stylesheet" href="{{ page.extra_css | relative_url }}">
+  {% endif %}
+
 </head>
 <body>
 

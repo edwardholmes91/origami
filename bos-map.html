@@ -1,91 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BOS Birmingham Mini Meeting — Online Attendees by Country</title>
-  <script type="text/javascript" src="https://gstatic.com/charts/loader.js"></script>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      margin: 0;
-      padding: 24px 16px;
-      background-color: #F8FAFC;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      color: #0F172A;
-    }
-    .container {
-      width: 100%;
-      max-width: 1000px;
-      margin: 0 auto;
-    }
-    .header {
-      text-align: center;
-      margin-bottom: 16px;
-    }
-    .header h1 {
-      margin: 0 0 4px 0;
-      font-size: 22px;
-      font-weight: 700;
-      color: #0F172A;
-    }
-    .header p {
-      margin: 0;
-      font-size: 14px;
-      color: #475569;
-    }
-    .map-card {
-      background: #FFFFFF;
-      border: 1px solid #CBD5E1;
-      border-radius: 8px;
-      padding: 12px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
-    }
-    .container {
-      width: 100%;
-      max-width: 800px; /* Controls the max width so it isn't overly wide on desktop */
-      margin: 0 auto;
-    }
-    #regions_div {
-      width: 100%;
-      aspect-ratio: 16 / 10; /* Locks height to match the map's exact shape at every width */
-    }
-    .legend {
-      margin-top: 12px;
-      padding: 12px 16px;
-      background: #FFFFFF;
-      border: 1px solid #CBD5E1;
-      border-radius: 8px;
-      font-size: 13px;
-      color: #1E293B;
-    }
-    .legend-title {
-      font-weight: 700;
-      color: #0F172A;
-      margin-bottom: 8px;
-    }
-    .legend-items {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 20px;
-    }
-    .legend-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .swatch {
-      width: 16px;
-      height: 12px;
-      display: inline-block;
-      flex-shrink: 0;
-      border: 1px solid #0F172A;
-    }
-  </style>
-</head>
-<body>
+---
+layout: default
+title: BOS Map
+extra_css: /css/map.css
+---
   <div class="container">
     <div class="header">
       <h1>BOS Birmingham Mini Meeting — Online Attendees by Country</h1>
@@ -126,7 +43,7 @@
       </div>
     </div>
   </div>
-
+  <script type="text/javascript" src="https://gstatic.com/charts/loader.js"></script>
   <script type="text/javascript">
     var tierValues = new Array(1, 2, 5, 18, 33);
     var tierColors = new Array('#DCFCE7', '#86EFAC', '#22C55E', '#15803D', '#14532D');
@@ -186,5 +103,3 @@
       });
     }
   </script>
-</body>
-</html>
